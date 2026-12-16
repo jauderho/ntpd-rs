@@ -24,13 +24,13 @@ jobs:
           sudo apt install --update musl-tools qemu-user-static crossbuild-essential-armhf crossbuild-essential-arm64 crossbuild-essential-i386
 
       - name: Install toolchain
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: "stable"
           components: "llvm-tools"
 
       - name: Install cross, cargo-deb and cargo-generate-rpm
-        uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a
+        uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347
         with:
           tool: cross, cargo-deb, cargo-generate-rpm
 
@@ -94,7 +94,7 @@ jobs:
           path: target/pkg/
 
       - name: Install toolchain
-        uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: "stable"
           components: "llvm-tools"
